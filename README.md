@@ -1,6 +1,13 @@
 <div align="center">
-  <!-- Custom Ruby SVG Banner -->
-  <img src="banner-ruby.svg" alt="Banner Túlio - DavizinhoDev1" width="820" />
+  <!-- 
+    COMO COLOCAR A IMAGEM AQUI NO GITHUB:
+    1. Salve a imagem gerada no seu computador (ex: banner.png).
+    2. Abra o editor do seu README.md no GitHub.
+    3. Arraste a imagem do seu computador e solte no lugar da linha <img> abaixo.
+    4. O GitHub vai gerar automaticamente um link parecido com:
+       ![banner](https://github.com/user-attachments/assets/...)
+  -->
+  <img src="./banner.png" alt="Banner Túlio - DavizinhoDev1" width="820" />
   <br><br>
   <a href="https://www.linkedin.com/in/t%C3%BAlio-3b4825377?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
