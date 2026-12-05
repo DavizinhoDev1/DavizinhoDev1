@@ -1,17 +1,14 @@
+
 <div align="center">
-  <!-- 
-    COMO COLOCAR A IMAGEM AQUI NO GITHUB:
-    1. Salve a imagem gerada no seu computador (ex: banner.png).
-    2. Abra o editor do seu README.md no GitHub.
-    3. Arraste a imagem do seu computador e solte no lugar da linha <img> abaixo.
-    4. O GitHub vai gerar automaticamente um link parecido com:
-       ![banner](https://github.com/user-attachments/assets/...)
-  -->
+
   <img src="./banner.png" alt="Banner Túlio - DavizinhoDev1" width="820" />
+
   <br><br>
-  <a href="https://www.linkedin.com/in/t%C3%BAlio-3b4825377?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+
+  <a href="https://www.linkedin.com/in/t%C3%BAlio-3b4825377/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-DA0B5B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+
 </div>
 
 <br>
@@ -35,7 +32,7 @@
 <div align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Data_Science-e0115f?style=for-the-badge&logo=databricks&logoColor=white" alt="Data Science" />
+  <img src="https://img.shields.io/badge/Data_Science-DA0B5B?style=for-the-badge&logo=databricks&logoColor=white" alt="Data Science" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </div>
 
