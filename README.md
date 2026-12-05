@@ -2,7 +2,7 @@
 <div align="center">
 
   <!-- ANIMATED RED BANNER -->
-  <img src="./banner_tulio_animado.gif"
+  <img src="./banner_animado.gif"
        alt="Banner Túlio - DavizinhoDev1"
        width="820" />
 
