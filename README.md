@@ -1,18 +1,23 @@
 
 <div align="center">
 
-  <img src="./banner.png" alt="Banner Túlio - DavizinhoDev1" width="820" />
+  <!-- ANIMATED RED BANNER -->
+  <img src="./banner_tulio_animado.gif"
+       alt="Banner Túlio - DavizinhoDev1"
+       width="820" />
 
   <br><br>
 
+  <!-- LINKEDIN -->
   <a href="https://www.linkedin.com/in/t%C3%BAlio-3b4825377/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-DA0B5B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-DA0B5B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 
 </div>
 
 <br>
 
+<!-- INTRODUCTION -->
 <p align="center">
   I am a <b>Data Science</b> enthusiast, building a solid foundation in programming and data analysis. I have basic knowledge of <b>Python</b> and <b>SQL</b> and aim to deepen my skills to explore data, uncover patterns, and transform information into insights.
 </p>
@@ -30,10 +35,12 @@
 ### 🛠️ Skills & Technologies
 
 <div align="left">
+
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/Data_Science-DA0B5B?style=for-the-badge&logo=databricks&logoColor=white" alt="Data Science" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+
 </div>
 
 <br>
@@ -56,14 +63,22 @@
 ### 📊 GitHub Stats
 
 <div align="center">
+
   <a href="https://github.com/DavizinhoDev1">
     <img height="170em" src="https://github-readme-stats.vercel.app/api?username=DavizinhoDev1&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" />
     <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DavizinhoDev1&layout=compact&langs_count=6&theme=radical&hide_border=true" alt="Top Languages" />
   </a>
+
 </div>
 
 ---
 
 <div align="center">
+
   <i>"Building knowledge to turn data into discoveries."</i> 💡
+
+  <br><br>
+
+  <img src="https://img.shields.io/badge/FOCUSED_ON-DATA_SCIENCE-DA0B5B?style=flat-square" />
+
 </div>
