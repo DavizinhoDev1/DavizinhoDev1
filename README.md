@@ -1,56 +1,126 @@
 <div align="center">
-  <!-- Banner animado no topo -->
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Olá,%20eu%20sou%20Túlio!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Foco%20em%20Data%20Science%20•%20Aprendizado%20Contínuo&descAlignY=60&descSize=18"/>
+  <!-- Custom SVG Banner -->
+  <svg width="820" height="320" viewBox="0 0 820 320" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <style>
+        .hello    { animation: fadeUp 0.6s ease 0.1s both; }
+        .name1    { animation: fadeUp 0.6s ease 0.4s both; }
+        .name2    { animation: fadeUp 0.6s ease 0.7s both; }
+        .sub      { animation: fadeUp 0.5s ease 1.0s both; }
+        .divider  { animation: fadeUp 0.5s ease 1.1s both; }
+        .desc1    { animation: fadeUp 0.5s ease 1.3s both; }
+        .desc2    { animation: fadeUp 0.5s ease 1.5s both; }
+        .logged   { animation: fadeUp 0.5s ease 1.7s both; }
+        .path     { animation: fadeUp 0.5s ease 1.9s both; }
+        .cursor   { animation: blink 1s step-end infinite; }
+        .border   { animation: glow 2.5s ease-in-out infinite; }
+        .icon     { animation: fadeUp 0.8s ease 0.5s both; }
+
+        @keyframes fadeUp {
+          from { opacity: 0; transform: translateY(8px); }
+          to   { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes blink {
+          0%, 100% { opacity: 1; }
+          50%       { opacity: 0; }
+        }
+        @keyframes glow {
+          0%, 100% { opacity: 0.35; }
+          50%       { opacity: 0.9; }
+        }
+      </style>
+    </defs>
+
+    <!-- Background -->
+    <rect width="820" height="320" rx="14" fill="#0d1117"/>
+
+    <!-- Animated border glow -->
+    <rect class="border" x="1.5" y="1.5" width="817" height="317" rx="13" fill="none" stroke="#00f5ff" stroke-width="1.5"/>
+
+    <!-- Corner brackets — cyan -->
+    <path d="M28 14 L14 14 L14 28" stroke="#38bdf8" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M792 14 L806 14 L806 28" stroke="#38bdf8" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M28 306 L14 306 L14 292" stroke="#38bdf8" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M792 306 L806 306 L806 292" stroke="#38bdf8" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+    <!-- Welcome to GitHub -->
+    <text class="hello" x="35" y="50" font-family="Courier New, monospace" font-size="14" fill="#34d399" letter-spacing="1">Welcome to GitHub 📊</text>
+
+    <!-- TULIO / DAVIZINHODEV1 -->
+    <text class="name1" x="35" y="118" font-family="Courier New, monospace" font-size="60" font-weight="bold" fill="#00f5ff" letter-spacing="4">TÚLIO</text>
+    <text class="name2" x="35" y="180" font-family="Courier New, monospace" font-size="42" font-weight="bold" fill="#00f5ff" letter-spacing="3">DavizinhoDev1</text>
+
+    <!-- Subtitle -->
+    <text class="sub" x="36" y="208" font-family="Courier New, monospace" font-size="13" fill="#93c5fd" letter-spacing="1">Data Science · Python · SQL · Continuous Learning</text>
+
+    <!-- Divider -->
+    <line class="divider" x1="35" y1="224" x2="600" y2="224" stroke="#005f73" stroke-width="1"/>
+
+    <!-- Description -->
+    <text class="desc1" x="35" y="244" font-family="Courier New, monospace" font-size="13" fill="#ede9ff"><tspan fill="#34d399" font-weight="bold">DataLab!</tspan> Exploring data, finding patterns, and</text>
+    <text class="desc2" x="35" y="261" font-family="Courier New, monospace" font-size="13" fill="#ede9ff">turning information into actionable insights.</text>
+
+    <!-- Logged in -->
+    <circle class="logged" cx="36" cy="280" r="5" fill="#00f5ff"/>
+    <text class="logged" x="48" y="284" font-family="Courier New, monospace" font-size="13" fill="#ede9ff">Logged in as user: <tspan fill="#00f5ff" font-weight="bold">DavizinhoDev1</tspan></text>
+
+    <!-- Path + blinking cursor -->
+    <text class="path" x="35" y="304" font-family="Courier New, monospace" font-size="13" fill="#ede9ff">~/DavizinhoDev1 <tspan fill="#a78bfa">[∠main]</tspan>  <tspan class="cursor" fill="#00f5ff">█</tspan></text>
+
+    <!-- GitHub icon -->
+    <svg class="icon" x="648" y="48" width="120" height="120" viewBox="0 0 24 24">
+      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.298 24 12c0-6.63-5.37-12-12-12z" fill="#00f5ff"/>
+    </svg>
+  </svg>
 </div>
 
 <p align="center">
-  Sou um entusiasta de <b>Data Science</b>, construindo minha base em programação e análise de dados. Tenho noções de <b>Python</b> e <b>SQL</b> e quero aprofundar meus conhecimentos para explorar dados, encontrar padrões e transformar informações em insights.
+  I am a <b>Data Science</b> enthusiast, building a solid foundation in programming and data analysis. I have basic knowledge of <b>Python</b> and <b>SQL</b> and aim to deepen my skills to explore data, uncover patterns, and transform information into insights.
 </p>
 
 <div align="center">
-  <!-- Substitua o link abaixo pelo link do seu perfil do LinkedIn -->
-  <a href="https://www.linkedin.com/in/SEU-LINKEDIN-AQUI/" target="_blank">
+  <a href="https://www.linkedin.com/in/t%C3%BAlio-3b4825377?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </div>
 
 ---
 
-### 👨‍💻 Sobre mim
+### 👨‍💻 About Me
 
-* 📊 Meu foco de desenvolvimento é a área de **Ciência de Dados**.
-* 🐍 Tenho conhecimentos iniciais em **Python** e **SQL**.
-* 🚀 Busco evoluir com estudo e prática, um passo de cada vez.
+* 📊 My main development focus is **Data Science**.
+* 🐍 I have foundational knowledge in **Python** and **SQL**.
+* 🚀 I strive to grow through consistent study and hands-on practice, one step at a time.
 
 ---
 
-### 🛠️ Conhecimentos e Tecnologias
+### 🛠️ Skills & Technologies
 
 <div align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/Data_Science-2C5364?style=for-the-badge&logo=databricks&logoColor=white" alt="Data Science"/>
+  <img src="https://img.shields.io/badge/Data_Science-005F73?style=for-the-badge&logo=databricks&logoColor=white" alt="Data Science"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 </div>
 
 <br>
 
-| Tecnologia | Conhecimento atual | Aplicação na área de dados |
+| Technology | Current Level | Application in Data |
 | :--- | :--- | :--- |
-| **Python** | Noções iniciais | Programação e base para análise de dados |
-| **SQL** | Noções iniciais | Consulta e organização de dados |
+| **Python** | Beginner | Programming and foundation for data analysis |
+| **SQL** | Beginner | Data querying and organization |
 
 ---
 
-### 🎯 Próximos passos
+### 🎯 Next Steps
 
-* [ ] Aprofundar meus conhecimentos em **Python** e **SQL**.
-* [ ] Estudar **análise exploratória de dados** e **fundamentos de estatística**.
-* [ ] Desenvolver **projetos práticos** e compartilhar meu aprendizado por aqui.
+* [ ] Deepen my knowledge in **Python** and **SQL**.
+* [ ] Study **exploratory data analysis (EDA)** and **statistics fundamentals**.
+* [ ] Build **practical projects** and share my learning journey here.
 
 ---
 
-### 📊 Estatísticas no GitHub
+### 📊 GitHub Stats
 
 <div align="center">
   <a href="https://github.com/DavizinhoDev1">
@@ -62,8 +132,5 @@
 ---
 
 <div align="center">
-  <i>"Construindo conhecimento para transformar dados em descobertas."</i> 💡
+  <i>"Building knowledge to turn data into discoveries."</i> 💡
 </div>
-
-<!-- Banner de rodapé -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer"/>
